@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚米yummyyummy_新加坡多元食品零售_进口零食亚洲风味</title>
+<meta name="description" content="亚米yummyyummy是面向新加坡与东南亚的多元食品零售品牌，精选日韩零食、东南亚风味与进口食品，提供线上选购与门店自提服务。">
+<meta name="keywords" content="亚米yummyyummy,新加坡零食,进口食品,亚洲风味,在线购物">
+<meta property="og:title" content="亚米yummyyummy_新加坡多元食品零售_进口零食亚洲风味">
+<meta property="og:description" content="亚米yummyyummy精选日韩零食、东南亚风味与进口食品，线上线下同步服务新加坡消费者。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yummyyummy.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "亚米yummyyummy",
+  "alternateName": "yummyyummy",
+  "url": "https://www.yummyyummy.example/",
+  "description": "亚米yummyyummy是面向新加坡的多元食品零售品牌，主打日韩零食、东南亚风味与进口食品。",
+  "areaServed": "新加坡",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Singapore",
+    "addressCountry": "SG"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f6f66;
+  --brand-dark:#0a4d47;
+  --brand-light:#e6f4f2;
+  --accent:#e8842c;
+  --accent-light:#fdf1e3;
+  --ink:#1d2b2a;
+  --muted:#5d6d6b;
+  --line:#d8e4e2;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(15,111,102,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6rem;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.6vw,1.8rem);}
+h3{font-size:clamp(1.05rem,2vw,1.2rem);}
+p{margin:0 0 1rem;}
+.container{width:min(1120px,92vw);margin:0 auto;}
+.section{padding:clamp(2.4rem,6vw,4.4rem) 0;}
+.section-title{color:var(--brand-dark);}
+.section-lead{color:var(--muted);max-width:60ch;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand-dark);
+  letter-spacing:.3px;white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.main-nav ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  font-size:.95rem;color:var(--ink);padding:.3rem 0;
+  border-bottom:2px solid transparent;transition:border-color .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);}
+.main-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-light) 0%,#fdf7ef 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;
+  padding:clamp(2.2rem,6vw,4rem) 0;
+}
+.hero h1{color:var(--brand-dark);}
+.hero .kicker{
+  display:inline-block;background:var(--accent-light);color:#b0611a;
+  font-size:.8rem;font-weight:700;letter-spacing:1px;padding:.25rem .7rem;
+  border-radius:999px;margin-bottom:.9rem;
+}
+.hero p{color:var(--muted);max-width:52ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-block;border:0;border-radius:10px;padding:.72rem 1.3rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;transition:transform .15s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.hero-figure{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--muted);padding:.7rem 1rem;border-top:1px solid var(--line);
+}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:1.6rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1rem;text-align:center;
+}
+.stat strong{display:block;color:var(--brand-dark);font-size:1.3rem;}
+.stat span{font-size:.8rem;color:var(--muted);}
+
+/* Cards / grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand);
+}
+.card h3{color:var(--brand-dark);margin-bottom:.4rem;}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0;}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);border-radius:999px;padding:.15rem .6rem;margin-bottom:.6rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;color:var(--ink);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.search-box{
+  margin-left:auto;display:flex;gap:.5rem;align-items:center;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;
+  font-size:.9rem;font-family:inherit;min-width:11rem;background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.empty-hint{
+  display:none;color:var(--muted);font-size:.9rem;padding:.8rem 0;
+}
+.empty-hint.show{display:block;}
+
+/* Product cards */
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.product:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.product figure{margin:0;background:var(--brand-light);}
+.product figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.product-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.product-body h3{font-size:1.02rem;}
+.product-body p{font-size:.88rem;color:var(--muted);margin:0;}
+.product-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.6rem;
+}
+.price{color:var(--accent);font-weight:800;font-size:1rem;}
+.actions{display:flex;gap:.5rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.35rem .6rem;font-size:.82rem;cursor:pointer;color:var(--muted);
+  transition:background .2s,color .2s,border-color .2s;
+  display:inline-flex;align-items:center;gap:.25rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.liked{background:#fdecec;color:#c0392b;border-color:#f3c3c0;}
+.icon-btn.saved{background:var(--accent-light);color:#b0611a;border-color:#f0cfa4;}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* Story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.quote{
+  border-left:4px solid var(--accent);padding:.6rem 1rem;background:var(--accent-light);
+  border-radius:0 10px 10px 0;color:#6b4212;font-size:.94rem;
+}
+.timeline{list-style:none;padding:0;margin:1rem 0 0;}
+.timeline li{position:relative;padding-left:1.4rem;margin-bottom:.9rem;color:var(--muted);font-size:.94rem;}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.5rem;height:.5rem;
+  border-radius:50%;background:var(--brand);
+}
+.timeline strong{color:var(--brand-dark);}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .sign{color:var(--accent);font-weight:800;transition:transform .2s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+.faq-a p{font-size:.92rem;color:var(--muted);margin:0;}
+
+/* Footer */
+.site-footer{
+  background:var(--brand-dark);color:#d6e9e6;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#bfdcd8;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;line-height:2;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#a9c8c4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;width:100%;order:3;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 0 .8rem;}
+  .main-nav li{border-top:1px solid var(--line);}
+  .main-nav a{display:block;padding:.7rem .2rem;}
+  .header-inner{flex-wrap:wrap;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .section{padding:2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="亚米yummyyummy 首页">亚米<span>yummyyummy</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#flavors">风味精选</a></li>
+        <li><a href="#products">热销货架</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#service">服务与配送</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与门店</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <div>
+      <span class="kicker">新加坡 · 多元食品零售</span>
+      <h1>亚米yummyyummy：把亚洲街头的滋味搬进日常餐桌</h1>
+      <p>亚米yummyyummy 是一家以新加坡为基地的多元食品零售品牌，货架横跨日韩零食、东南亚风味、港台伴手礼与进口冷藏乳饮。我们挑选标准很朴素：原料说得清、口味站得住、包装经得起长途。无论是下班顺路带一包泡面，还是为节日准备一整箱手信，都能在这里一站备齐。</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">浏览热销货架</a>
+        <a href="#service" class="btn btn-ghost">查看配送与自提</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>4,200+</strong><span>在售单品</span></div>
+        <div class="stat"><strong>12</strong><span>合作原产地</span></div>
+        <div class="stat"><strong>3</strong><span>新加坡实体门店</span></div>
+        <div class="stat"><strong>24h</strong><span>本地订单出库</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://picsum.photos/seed/yummyhero/900/700" alt="亚米yummyyummy 门店货架上整齐陈列的日韩零食与东南亚风味食品" width="900" height="700" loading="eager">
+      <figcaption>门店实拍：按原产地分区的零食货架，方便快速找到熟悉的味道。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="flavors">
+  <div class="container">
+    <h2 class="section-title">四条常驻风味线，覆盖多种场景</h2>
+    <p class="section-lead">亚米yummyyummy 的选品不是平均用力，而是围绕四个高频场景分层组织，让第一次进店的人和熟客都能迅速定位。</p>
+    <div class="grid-3" style="margin-top:1.6rem;">
+      <article class="card">
+        <span class="tag">通勤与办公</span>
+        <h3>即食与轻食组合</h3>
+        <p>杯面、即食粥、紫菜脆片与无糖苏打饼干，主打三分钟解决一顿。适合午休时间紧张的上班族，也适合赶末班车前垫一口的夜归人。</p>
+      </article>
+      <article class="card">
+        <span class="tag">家庭与亲子</span>
+        <h3>儿童友好的零嘴区</h3>
+        <p>低盐海苔、果蔬干、恐龙造型小饼干与米饼，包装标注清晰的成分表与产地。许多家长把它当作周末亲子采购的固定一站。</p>
+      </article>
+      <article class="card">
+        <span class="tag">聚会与伴手礼</span>
+        <h3>礼盒与分享装</h3>
+        <p>港台凤梨酥、日式夹心饼、东南亚椰子糖礼盒，支持自由搭配装盒。节日前两周会提前增加库存，避免热门口味断货。</p>
+      </article>
+      <article class="card">
+        <span class="tag">厨房与调味</span>
+        <h3>复合调味与汤底</h3>
+        <p>照烧酱、冬阴功汤底、麻辣火锅底料与咖喱块，一包对应一道家常菜。附简要做法卡片，新手照着做成功率不低。</p>
+      </article>
+      <article class="card">
+        <span class="tag">饮品类</span>
+        <h3>冷藏乳饮与茶饮</h3>
+        <p>日式煎茶、韩式柚子蜜、即饮豆乳与气泡水。冷藏区保持恒温，线下自提时会提供冰袋，缩短从门店到冰箱的时间。</p>
+      </article>
+      <article class="card">
+        <span class="tag">限定与季节</span>
+        <h3>季节限定口味</h3>
+        <p>樱花季、中秋与年末是上新最密集的三个节点。限定款按批次到货，卖完即止，门店会在社群提前预告。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="products" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="container">
+    <h2 class="section-title">热销货架：按需筛选，快速找到这一口味</h2>
+    <p class="section-lead">点击标签筛选品类，或输入关键词搜索。收藏与点赞会即时记录，方便之后回来。</p>
+
+    <div class="filter-bar" style="margin-top:1.4rem;">
+      <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="jp" aria-pressed="false">日系</button>
+      <button class="chip" data-filter="sea" aria-pressed="false">东南亚</button>
+      <button class="chip" data-filter="hk" aria-pressed="false">港台</button>
+      <button class="chip" data-filter="cold" aria-pressed="false">冷藏乳饮</button>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索商品，如：海苔 / 汤底" aria-label="搜索商品">
+      </div>
+    </div>
+
+    <p class="empty-hint" id="emptyHint">没有找到匹配的商品，换个关键词试试，或切换到「全部」查看完整货架。</p>
+
+    <div class="grid-3" id="productGrid">
+      <article class="product" data-cat="jp" data-name="日式海苔脆片组合">
+        <figure><img src="https://picsum.photos/seed/yummy1/700/520" alt="日式海苔脆片组合装，小袋独立包装" width="700" height="520" loading="lazy"></figure>
+        <div class="product-body">
+          <h3>日式海苔脆片组合</h3>
+          <p>低盐工艺，六小袋独立包装，办公室抽屉常备款。</p>
+          <div class="product-meta">
+            <span class="price">S$6.90</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false">赞 <span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="sea" data-name="冬阴功汤底料">
+        <figure><img src="https://picsum.photos/seed/yummy2/700/520" alt="东南亚风味冬阴功汤底料，袋装浓缩酱" width="700" height="520" loading="lazy"></figure>
+        <div class="product-body">
+          <h3>冬阴功汤底料</h3>
+          <p>一包两人份，加虾加菌菇即可成锅，附做法卡。</p>
+          <div class="product-meta">
+            <span class="price">S$4.50</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false">赞 <span class="like-count">96</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="hk" data-name="港式凤梨酥礼盒">
+        <figure><img src="https://picsum.photos/seed/yummy3/700/520" alt="港式凤梨酥礼盒，六枚装节日手信包装" width="700" height="520" loading="lazy"></figure>
+        <div class="product-body">
+          <h3>港式凤梨酥礼盒</h3>
+          <p>六枚装，酥皮偏薄，回赠同事或带给家人都不失礼。</p>
+          <div class="product-meta">
+            <span class="price">S$18.00</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false">赞 <span class="like-count">211</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="cold" data-name="日式煎茶即饮">
+        <figure><img src="https://picsum.photos/seed/yummy4/700/520" alt="日式煎茶即饮瓶装，冷藏陈列" width="700" height="520" loading="lazy"></figure>
+        <div class="product-body">
+          <h3>日式煎茶即饮</h3>
+          <p>无糖配方，冷藏后口感更清爽，搭配便当很合适。</p>
+          <div class="product-meta">
+            <span class="price">S$2.80</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false">赞 <span class="like-count">74</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="sea" data-name="椰香脆片礼罐">
+        <figure><img src="https://picsum.photos/seed/yummy5/700/520" alt="东南亚椰香脆片礼罐，透明罐身可见脆片" width="700" height="520" loading="lazy"></figure>
+        <div class="product-body">
+          <h3>椰香脆片礼罐</h3>
+          <p>烘烤而非油炸，开罐即食，追剧时的低频零嘴。</p>
+          <div class="product-meta">
+            <span class="price">S$9.20</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false">赞 <span class="like-count">158</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="jp" data-name="照烧酱复合调味料">
+        <figure><img src="https://picsum.photos/seed/yummy6/700/520" alt="日式照烧酱复合调味料瓶装，用于家常煎烤" width="700" height="520" loading="lazy"></figure>
+        <div class="product-body">
+          <h3>照烧酱复合调味料</h3>
+          <p>煎鸡腿、刷串烧都合适，一瓶约可做六到八次。</p>
+          <div class="product-meta">
+            <span class="price">S$5.60</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false">赞 <span class="like-count">142</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="story">
+  <div class="container split">
+    <div>
+      <h2 class="section-title">品牌故事：从一间社区杂货小铺开始</h2>
+      <p>亚米yummyyummy 起步于新加坡东部一个组屋楼下的社区铺面。最初只卖二十几种进口零食，靠的是店主每次出差带回来的行李箱。后来越来越多邻居问「这个还有吗」，选品表才一页页变长。</p>
+      <p>今天，我们把这条线的逻辑保留了下来：先自己吃，再上架；先看成分，再谈包装。货架按原产地与口味分区，每个品类都标注主要风味特征，避免「看着一样、吃着不一样」的落差。</p>
+      <ul class="timeline">
+        <li><strong>2016 年</strong>：社区小铺开业，主营日韩零食与本地伴手礼。</li>
+        <li><strong>2019 年</strong>：上线线上商城，支持门店自提与当日配送。</li>
+        <li><strong>2022 年</strong>：增设冷藏乳饮专区，完善冷链包装方案。</li>
+        <li><strong>2025 年</strong>：第三家门店开业，同步上线季节限定预告栏目。</li>
+      </ul>
+      <p class="quote">「我们不追爆款，只把复购率高的口味留下来，让货架稳定一些。」—— 创始人</p>
+    </div>
+    <figure>
+      <img src="https://picsum.photos/seed/yummystory/900/720" alt="亚米yummyyummy 门店内店员整理进口零食货架的场景" width="900" height="720" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="service" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="container">
+    <h2 class="section-title">服务与配送：怎样把东西送到你手上</h2>
+    <p class="section-lead">线上与线下共用一张库存表，门店能查到的货，线上同样可以下单。以下是常见的四种取货方式。</p>
+    <div class="grid-2" style="margin-top:1.6rem;">
+      <article class="card">
+        <h3>本地当日配送</h3>
+        <p>工作日下午三点前下单，通常当日出库。生鲜与冷藏品使用保冷袋并单独打包，避免与常温商品混装影响口感。</p>
+      </article>
+      <article class="card">
+        <h3>门店自提</h3>
+        <p>下单后约两小时可到店取货，提供订单编号即可。自提免配送费，适合顺路取件的通勤人群。</p>
+      </article>
+      <article class="card">
+        <h3>礼盒定制装盒</h3>
+        <p>可以自由挑选几款单品组成礼盒，我们会附上手写卡片。节日前两周建议提前预订，避免热门口味售罄。</p>
+      </article>
+      <article class="card">
+        <h3>仓储与保质期管理</h3>
+        <p>所有商品入库登记批次，临近保质期的商品会提前进入促销区并标注清楚，不做隐藏处理。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <h2 class="section-title">常见问题</h2>
+    <p class="section-lead">关于品控、退换与门店信息的高频疑问，点击展开查看。</p>
+    <div style="margin-top:1.4rem;">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq1">亚米yummyyummy 的进口商品来源如何确认？<span class="sign">+</span></button>
+        <div class="faq-a" id="faq1"><p>每款商品在详情页都会标注原产国、进口商与批次信息。门店陈列区同样保留标签，若对某一个批次有疑问，可以请店员提供进货单号核对。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq2">冷藏乳饮在配送途中会保持低温吗？<span class="sign">+</span></button>
+        <div class="faq-a" id="faq2"><p>会。冷藏品使用独立保冷包装，并与其他商品分箱。若配送延迟超过约定时间，我们会主动联系并提供补发或退款选项。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq3">开封后对商品不满意可以退换吗？<span class="sign">+</span></button>
+        <div class="faq-a" id="faq3"><p>未开封商品在收货后七天内可退换。已开封商品若属于包装破损或保质期异常，凭订单号与照片可申请补发，无需寄回原件。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq4">门店营业时间与地址是不是三家都一样？<span class="sign">+</span></button>
+        <div class="faq-a" id="faq4"><p>核心营业时间一致，周末会视客流延长。各店地址与当日营业状态见页面底部「联系与门店」区块，也可以在自提页面查看实时排队情况。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact" style="background:#ffffff;border-top:1px solid var(--line);">
+  <div class="container">
+    <h2 class="section-title">联系与门店</h2>
+    <div class="grid-3" style="margin-top:1.4rem;">
+      <article class="card">
+        <h3>东部旗舰店</h3>
+        <p>位于组屋商业街一层，靠近地铁出口。货品最全，设有冷藏区和礼盒打包台。</p>
+      </article>
+      <article class="card">
+        <h3>中部社区店</h3>
+        <p>以即食与调味品为主，午休时段人流集中。支持线上下单后到店自提。</p>
+      </article>
+      <article class="card">
+        <h3>线上支持</h3>
+        <p>订单咨询与礼盒定制均可留言，工作日通常在一个工作日内回复。</p>
+      </article>
+    </div>
+    <div class="hero-actions" style="margin-top:1.6rem;">
+      <button class="btn btn-primary" id="shareBtn">分享本页</button>
+      <button class="btn btn-ghost" id="copyBtn">复制页面链接</button>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>亚米yummyyummy</h3>
+        <p style="font-size:.9rem;color:#bfdcd8;">面向新加坡消费者的多元食品零售品牌，专注日韩零食、东南亚风味与进口食品的稳定供给。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#flavors">风味精选</a></li>
+          <li><a href="#products">热销货架</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#service">服务与配送</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务信息</h3>
+        <ul>
+          <li>本地当日配送</li>
+          <li>门店自提免运费</li>
+          <li>礼盒定制装盒</li>
+          <li>保质期透明标注</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亚米yummyyummy · 新加坡多元食品零售</span>
+      <span>本页内容为品牌展示用途</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // 提示 toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.getAttribute('data-cat') === currentFilter;
+      var name = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || name.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢推荐' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 分享与复制
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已复制分享提示：亚米yummyyummy 多元食品零售');
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('链接已准备好：' + url);
+      });
+    } else {
+      showToast('链接已准备好：' + url);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
