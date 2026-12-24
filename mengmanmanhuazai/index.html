@@ -1,0 +1,1018 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>梦漫漫画_原创国漫阅读平台_热血治愈条漫推荐</title>
+<meta name="description" content="梦漫漫画是原创国漫在线阅读平台，汇集热血少年、治愈日常、科幻悬疑等条漫作品，提供高清阅读、每日更新与创作者社区。">
+<meta name="keywords" content="梦漫漫画,国漫阅读,原创漫画,条漫,热血漫,治愈漫画">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4f3ce0;
+  --brand-deep:#2f2484;
+  --brand-soft:#ece9ff;
+  --accent:#ff5c7a;
+  --accent-soft:#ffe6ec;
+  --ink:#1a1b2e;
+  --ink-2:#3b3d56;
+  --muted:#6a6d87;
+  --line:#e2e3f0;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(40,32,110,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(var(--max),92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:66px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;
+  color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(79,60,224,.35);
+}
+.nav{margin-left:auto}
+.nav ul{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;
+}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.55rem 1.1rem;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),#6a56ff);
+  color:#fff;font-size:.9rem;font-weight:600;
+  box-shadow:0 8px 20px rgba(79,60,224,.28);
+  transition:transform .2s,box-shadow .2s;
+  white-space:nowrap;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(79,60,224,.36)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(255,92,122,.16),transparent 62%),
+    radial-gradient(760px 480px at 8% 88%,rgba(79,60,224,.20),transparent 65%),
+    linear-gradient(160deg,#f4f3ff 0%,#fbfbff 50%,#fdf1f4 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);
+  align-items:center;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.32rem .85rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);
+  font-size:.8rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:var(--shadow);
+}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.05rem);
+  letter-spacing:-.5px;margin:1rem 0 .8rem;
+  color:var(--brand-deep);
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{color:var(--ink-2);max-width:34em;font-size:clamp(.96rem,1.15vw,1.06rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:13px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#6a56ff);color:#fff;box-shadow:0 10px 24px rgba(79,60,224,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(79,60,224,.4)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{transform:translateY(-2px);background:var(--brand-soft)}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);
+  margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line);
+}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--muted)}
+.hero-art{
+  position:relative;display:grid;grid-template-columns:1fr 1fr;gap:.9rem;
+}
+.hero-art figure{
+  margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);
+  background:#fff;transition:transform .35s;
+}
+.hero-art figure:hover{transform:translateY(-6px)}
+.hero-art figure:nth-child(1){transform:translateY(-14px)}
+.hero-art figure:nth-child(3){transform:translateY(-14px)}
+.hero-art img{aspect-ratio:3/4;object-fit:cover;width:100%}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.6rem,5.5vw,4.2rem) 0}
+.sec-head{max-width:56em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--muted);margin:0}
+.alt-bg{background:#fff}
+
+/* ---------- filter tools ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem}
+.search-wrap{position:relative;flex:1 1 240px;min-width:200px}
+.search-wrap input{
+  width:100%;padding:.72rem 1rem .72rem 2.5rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.94rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(79,60,224,.14)}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-52%);
+  font-size:1.15rem;color:var(--muted);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  padding:.45rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.is-active{background:linear-gradient(135deg,var(--brand),#6a56ff);color:#fff;border-color:transparent;box-shadow:0 8px 18px rgba(79,60,224,.26)}
+.filter-note{font-size:.84rem;color:var(--muted);margin:0 0 1.2rem}
+
+/* ---------- works grid ---------- */
+.works-grid{
+  display:grid;gap:clamp(1rem,2.2vw,1.6rem);
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+}
+.work{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d6d2ff}
+.work-thumb{position:relative;overflow:hidden;background:#eeecff}
+.work-thumb img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s}
+.work:hover .work-thumb img{transform:scale(1.06)}
+.work-cat{
+  position:absolute;left:.75rem;top:.75rem;
+  padding:.22rem .7rem;border-radius:999px;font-size:.74rem;font-weight:700;
+  background:rgba(26,27,46,.78);color:#fff;backdrop-filter:blur(4px);
+}
+.work-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.work-body h3{margin:0 0 .35rem;font-size:1.04rem;color:var(--brand-deep)}
+.work-body p{font-size:.88rem;color:var(--muted);margin:0 0 .9rem;flex:1}
+.work-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--muted)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  padding:.34rem .68rem;border-radius:10px;background:var(--brand-soft);
+  color:var(--brand-deep);font-size:.82rem;font-weight:700;transition:.2s;
+}
+.like-btn:hover{background:#ddd8ff}
+.like-btn.is-liked{background:var(--accent-soft);color:#c8324f}
+.like-btn .heart{font-size:.95rem;line-height:1}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+
+/* ---------- features ---------- */
+.features-grid{
+  display:grid;gap:clamp(1rem,2.4vw,1.8rem);
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.35rem;transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:48px;height:48px;border-radius:14px;display:grid;place-items:center;
+  font-size:1.3rem;margin-bottom:.9rem;
+  background:linear-gradient(135deg,var(--brand-soft),var(--accent-soft));
+  color:var(--brand-deep);
+}
+.feature h3{margin-bottom:.4rem;color:var(--brand-deep)}
+.feature p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* ---------- editorial / article list ---------- */
+.read-grid{
+  display:grid;gap:clamp(1.2rem,3vw,2.2rem);
+  grid-template-columns:1.35fr .65fr;align-items:start;
+}
+.article-list{display:grid;gap:1rem}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;transition:border-color .25s,box-shadow .25s;
+}
+.article-card:hover{border-color:#d6d2ff;box-shadow:var(--shadow)}
+.article-card h3{font-size:1.06rem;margin:0 0 .35rem;color:var(--brand-deep)}
+.article-card .meta{font-size:.78rem;color:var(--muted);margin-bottom:.55rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.article-card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.side-box{
+  background:linear-gradient(165deg,#2f2484,#4f3ce0 70%,#6a56ff);
+  color:#fff;border-radius:var(--radius);padding:1.6rem 1.4rem;
+  box-shadow:0 16px 34px rgba(47,36,132,.28);
+}
+.side-box h3{color:#fff}
+.side-box p{font-size:.9rem;color:rgba(255,255,255,.82)}
+.side-box ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.65rem}
+.side-box li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.88rem;color:rgba(255,255,255,.9);
+  padding-bottom:.65rem;border-bottom:1px solid rgba(255,255,255,.14);
+}
+.side-box li:last-child{border-bottom:none;padding-bottom:0}
+.side-box li b{color:#ffd7e0;font-weight:700}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.75rem;max-width:56em}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:#d6d2ff;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.15rem;text-align:left;font-weight:600;font-size:.98rem;color:var(--brand-deep);
+}
+.faq-q .plus{font-size:1.2rem;color:var(--brand);transition:transform .25s;line-height:1}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;font-size:.92rem;color:var(--muted)}
+
+/* ---------- creator / cta ---------- */
+.cta{
+  background:linear-gradient(140deg,#2f2484,#4f3ce0 60%,#7a3fd4);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 44px rgba(47,36,132,.3);
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:rgba(255,255,255,.86);margin-bottom:1.2rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.cta .btn-white{background:#fff;color:var(--brand-deep)}
+.cta .btn-white:hover{transform:translateY(-2px)}
+.cta .btn-line{border:1px solid rgba(255,255,255,.5);color:#fff}
+.cta .btn-line:hover{background:rgba(255,255,255,.12)}
+.cta-visual{
+  border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.1);
+}
+.cta-visual img{aspect-ratio:16/11;object-fit:cover}
+
+/* ---------- timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.timeline li{
+  display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.timeline li:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.timeline time{font-weight:800;color:var(--brand);font-size:.92rem}
+.timeline h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand-deep)}
+.timeline p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#1a1b2e;color:rgba(255,255,255,.72);
+  padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{
+  display:grid;gap:1.6rem;grid-template-columns:1.5fr 1fr 1fr 1fr;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.88rem}
+.site-footer p{font-size:.88rem;line-height:1.8}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.15rem;margin-bottom:.7rem}
+.footer-logo .mark{
+  width:32px;height:32px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));font-size:.78rem;font-weight:700;
+}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;
+}
+.social{display:flex;gap:.6rem;margin-top:.8rem}
+.social a{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:rgba(255,255,255,.08);font-size:.85rem;transition:.2s;
+}
+.social a:hover{background:var(--brand)}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:18px;bottom:20px;z-index:70;
+  width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,var(--brand),#6a56ff);color:#fff;
+  display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(79,60,224,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .3s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,14px);
+  background:#1a1b2e;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:80;
+  opacity:0;visibility:hidden;transition:all .28s;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .read-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .header-inner{min-height:60px}
+  .nav-toggle{display:flex}
+  .header-cta{display:none}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(26,27,46,.10);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+    margin-left:0;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.15rem}
+  .nav a{padding:.72rem .8rem;font-size:1rem;border-radius:10px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{max-width:520px;margin:0 auto}
+  .hero-art figure:nth-child(1),.hero-art figure:nth-child(3){transform:none}
+  .timeline li{grid-template-columns:1fr;gap:.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem 2rem}
+}
+@media (max-width:480px){
+  .works-grid{grid-template-columns:1fr}
+  .hero-art{grid-template-columns:1fr 1fr}
+  .btn{padding:.72rem 1.15rem;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="梦漫漫画 首页">
+      <span class="mark" aria-hidden="true">梦</span>
+      梦漫漫画
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#works">热门作品</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#journal">漫评资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#creator">创作者计划</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#works">开始阅读</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">每日 10:00 更新 · 原创国漫阅读平台</span>
+        <h1 id="heroTitle">梦漫漫画：在每一格画框里，遇见<em>鲜活的国漫世界</em></h1>
+        <p class="hero-lead">梦漫漫画专注于原创条漫与国漫连载，覆盖热血少年、治愈日常、科幻悬疑、古风幻境与都市情感五条主线。我们坚持高清画质、无干扰阅读与稳定更新，让每一位读者都能在细节里读到创作者的用心。翻页之间，故事的呼吸、人物的温度，都不再被压缩与模糊。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览全部作品</a>
+          <a class="btn btn-ghost" href="#journal">阅读本期漫评</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>5,800+</strong><span>连载与完结作品</span></div>
+          <div><strong>320 万</strong><span>月度活跃读者</span></div>
+          <div><strong>每日 10:00</strong><span>固定更新时段</span></div>
+          <div><strong>4.9 / 5</strong><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <figure><img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=600&q=70" alt="梦漫漫画推荐的热血少年题材条漫封面插画" loading="eager"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1524146128017-b9dd0bfd2778?auto=format&fit=crop&w=600&q=70" alt="梦漫漫画治愈日常题材条漫的手绘场景" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=600&q=70" alt="梦漫漫画古风幻境题材作品的角色设定线稿" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?auto=format&fit=crop&w=600&q=70" alt="梦漫漫画科幻悬疑题材作品的未来城市背景画面" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Works</span>
+        <h2 id="worksTitle">梦漫漫画热门作品精选</h2>
+        <p>以下作品均由梦漫漫画编辑部与签约作者共同打磨，支持关键词检索与题材筛选。输入作品名、作者名或题材即可即时过滤，点击心形按钮为喜欢的故事点赞。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-wrap">
+          <input type="search" id="workSearch" placeholder="搜索作品名、作者或题材，例如：剑、治愈、星轨" aria-label="搜索梦漫漫画作品">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="题材筛选">
+          <button class="tag-btn is-active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="热血" type="button">热血</button>
+          <button class="tag-btn" data-tag="治愈" type="button">治愈</button>
+          <button class="tag-btn" data-tag="科幻" type="button">科幻</button>
+          <button class="tag-btn" data-tag="古风" type="button">古风</button>
+          <button class="tag-btn" data-tag="都市" type="button">都市</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 8 部作品。</p>
+
+      <div class="works-grid" id="worksGrid">
+
+        <article class="work" data-tag="热血" data-key="赤霄少年团 热血 少年 剑 成长">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=70" alt="梦漫漫画热血少年题材作品赤霄少年团封面" loading="lazy">
+            <span class="work-cat">热血</span>
+          </div>
+          <div class="work-body">
+            <h3>赤霄少年团</h3>
+            <p>一支被误解的少年剑队，在废墟之上重燃信念。作者以利落的动作分镜和扎实的情绪铺陈，讲述成长如何一点点练习出来。</p>
+            <div class="work-meta">
+              <span>连载中 · 更新至 148 话</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">2136</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="治愈" data-key="云边小食堂 治愈 日常 美食 温暖">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="梦漫漫画治愈日常题材作品云边小食堂中的烘焙场景" loading="lazy">
+            <span class="work-cat">治愈</span>
+          </div>
+          <div class="work-body">
+            <h3>云边小食堂</h3>
+            <p>开在山脊上的小食堂，只接待迷路的旅人。一饭一蔬之间，故事缓慢地暖起来，适合在深夜安静翻完一章。</p>
+            <div class="work-meta">
+              <span>连载中 · 更新至 96 话</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">1782</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="科幻" data-key="星轨拾荒者 科幻 悬疑 太空 废土">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="梦漫漫画科幻悬疑题材作品星轨拾荒者的深空背景插画" loading="lazy">
+            <span class="work-cat">科幻</span>
+          </div>
+          <div class="work-body">
+            <h3>星轨拾荒者</h3>
+            <p>在废弃轨道站里，拾荒者捡到一段不该存在的录音。冷色调的画面与克制的叙事，让悬念在第三章彻底炸开。</p>
+            <div class="work-meta">
+              <span>连载中 · 更新至 72 话</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">1544</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="古风" data-key="长安灯录 古风 幻境 志怪 长安">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=700&q=70" alt="梦漫漫画古风幻境题材作品长安灯录的夜色街巷画面" loading="lazy">
+            <span class="work-cat">古风</span>
+          </div>
+          <div class="work-body">
+            <h3>长安灯录</h3>
+            <p>掌灯人夜行长安，替幽魂了却未竟之事。线描考究、配色素雅，把志怪故事写出人情的余温。</p>
+            <div class="work-meta">
+              <span>连载中 · 更新至 121 话</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">1915</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="都市" data-key="第七层公寓 都市 情感 生活 群像">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=700&q=70" alt="梦漫漫画都市情感题材作品第七层公寓中的城市夜景" loading="lazy">
+            <span class="work-cat">都市</span>
+          </div>
+          <div class="work-body">
+            <h3>第七层公寓</h3>
+            <p>同一栋楼里的七个房间，七段互不相干又彼此照亮的日常。群像叙事细腻，台词尤其耐读。</p>
+            <div class="work-meta">
+              <span>连载中 · 更新至 63 话</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">1268</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="热血" data-key="逆风跑道 热血 竞技 青春 田径">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="梦漫漫画热血竞技题材作品逆风跑道的操场画面" loading="lazy">
+            <span class="work-cat">热血</span>
+          </div>
+          <div class="work-body">
+            <h3>逆风跑道</h3>
+            <p>成绩垫底的田径队，靠着一股不服输的劲儿挤进决赛。速度线的处理非常讲究，读来心跳跟着加快。</p>
+            <div class="work-meta">
+              <span>已完结 · 全 88 话</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">1437</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="治愈" data-key="慢慢来的春天 治愈 校园 友情 四季">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="梦漫漫画治愈校园题材作品慢慢来的春天的林间场景" loading="lazy">
+            <span class="work-cat">治愈</span>
+          </div>
+          <div class="work-body">
+            <h3>慢慢来的春天</h3>
+            <p>转学生与值日生的四季小事，没有大事件，却把少年的笨拙与善意画得恰到好处。</p>
+            <div class="work-meta">
+              <span>已完结 · 全 54 话</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">1109</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="科幻" data-key="一号实验室 科幻 悬疑 机甲 灾难">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="梦漫漫画科幻机甲题材作品一号实验室的实验室画面" loading="lazy">
+            <span class="work-cat">科幻</span>
+          </div>
+          <div class="work-body">
+            <h3>一号实验室</h3>
+            <p>地下九层突然失联，唯一幸存的实习生必须独自查明真相。设定硬核，反转密度很高。</p>
+            <div class="work-meta">
+              <span>连载中 · 更新至 39 话</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="count">982</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="alt-bg" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Experience</span>
+        <h2 id="featuresTitle">为什么读者选择梦漫漫画</h2>
+        <p>阅读体验不是一句口号，而是由画质、排版、更新节奏和社区氛围共同决定的。梦漫漫画把这几件事拆成了可以逐条验证的细节。</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>高清无损画质</h3>
+          <p>条漫按原始分辨率分发，放大到桌面端依然能看清笔触与网点。对细节敏感的读者，可以在阅读设置中切换原画模式，图像加载采用渐进式渲染，不会出现大块白屏。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◉</div>
+          <h3>无干扰沉浸排版</h3>
+          <p>页面默认隐藏无关模块，只保留翻页、进度与收藏入口。滚动方向、行间距、深色模式均可自定义，长时间追更时眼睛负担更小，通勤路上单手操作也顺手。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>稳定更新与追更提醒</h3>
+          <p>梦漫漫画坚持每日 10:00 集中更新，作者如遇延期会在作品页提前说明。加入书架后可开启更新提醒，开更那一刻推送到达，不必再反复刷新确认。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>鼓励原创的编辑机制</h3>
+          <p>编辑部与作者签订清晰的收益分成协议，稿酬按章节结算。每部新作都有责编跟进分镜节奏与台词打磨，读者评论中的有效反馈也会整理成修改建议回传。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">❖</div>
+          <h3>克制的社区氛围</h3>
+          <p>书评区以剧情讨论为主，支持剧透折叠与关键词屏蔽。梦漫漫画更希望讨论回到故事本身：某条支线的伏笔、某个分镜的留白，都值得被认真聊一聊。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>多端同步书架</h3>
+          <p>手机、平板与桌面端共享同一份书架与阅读进度。换设备继续读时，页面会定位到上次停下的那一格，收藏与点赞记录也一并保留。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="journalTitle">梦漫漫画漫评与行业观察</h2>
+        <p>每周更新的编辑手记，记录我们如何选题、读稿、判断一部作品是否值得连载。内容来自编辑部的一线工作，也包括读者问得最多的那些问题。</p>
+      </div>
+      <div class="read-grid">
+        <div class="article-list">
+          <article class="article-card">
+            <div class="meta"><span>编辑手记</span><span>2026-12-01</span><span>约 6 分钟</span></div>
+            <h3>热血漫的分镜为什么越来越"快"</h3>
+            <p>近两年读者对节奏的忍耐度明显下降，这倒逼创作者在开头三话就必须给出钩子。梦漫漫画编辑部在审稿时发现，真正留得住人的不是画面有多满，而是每一格是否推动情绪往前走。我们把《赤霄少年团》第一话改了三版，删掉两段交代世界观的对白，反而让主角的处境更清楚。快，不等于乱；留白，也是一种叙事。</p>
+          </article>
+          <article class="article-card">
+            <div class="meta"><span>题材观察</span><span>2026-11-24</span><span>约 8 分钟</span></div>
+            <h3>治愈系条漫的"慢"是从哪里来的</h3>
+            <p>《云边小食堂》上线半年，评论区出现频率最高的词是"松一口气"。与热血题材相反，治愈系作品的节奏设计更依赖环境细节：锅盖的水汽、窗台的猫、客人放下碗筷的动作。梦漫漫画的作者会在分镜稿旁标注每一格的"停留时长"，这个习惯直接影响了读者的阅读速度，也让整部作品有了呼吸感。</p>
+          </article>
+          <article class="article-card">
+            <div class="meta"><span>行业观察</span><span>2026-11-16</span><span>约 7 分钟</span></div>
+            <h3>原创国漫的编辑流程，究竟在改什么</h3>
+            <p>很多人以为责编的工作是"挑错"，其实更多时候是在做选择题。人物设定是否与后续剧情匹配、悬疑线索的埋点是否会被读者提前猜到、章节标题能不能在不剧透的前提下制造好奇，这些都是反复权衡的结果。梦漫漫画希望把流程讲清楚，让新人作者知道一份稿子从投递到上线，究竟会经历哪几道关卡。</p>
+          </article>
+          <article class="article-card">
+            <div class="meta"><span>读者问答</span><span>2026-11-08</span><span>约 5 分钟</span></div>
+            <h3>关于付费、打赏与作者收益的几个说明</h3>
+            <p>针对读者关心的收费问题，我们统一作答：梦漫漫画的基础章节全部免费，部分完结作品的精华章节采用单章解锁，绝不设置强制观看广告。作者收益由基础稿酬与读者打赏两部分构成，打赏全额归创作者，平台不抽成。每一笔数据都会在作者后台可见，月度账单可导出核对。</p>
+          </article>
+        </div>
+        <aside class="side-box">
+          <h3>本周编辑部推荐</h3>
+          <p>如果你刚打开梦漫漫画，不妨从这份短清单开始，三部作品分别代表我们看重的三种能力。</p>
+          <ul>
+            <li><b>01</b>《长安灯录》——看线描与配色如何服务氛围。</li>
+            <li><b>02</b>《星轨拾荒者》——看悬疑线索怎样在十章内回收。</li>
+            <li><b>03</b>《第七层公寓》——看群像故事怎样写得既轻又准。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="alt-bg" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Milestones</span>
+        <h2 id="timelineTitle">梦漫漫画的成长记录</h2>
+        <p>从三个人的小组到现在的编辑部，我们把每一年的节点都记了下来。这些日期不是宣传，只是提醒自己：更新不能断，标准不能降。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2021-04">2021.04</time>
+          <div>
+            <h3>平台正式上线</h3>
+            <p>首批签约作者 17 位，共上线 43 部作品，《慢慢来的春天》作为开站头图被读者记住。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2022-09">2022.09</time>
+          <div>
+            <h3>推出高清原画与深色模式</h3>
+            <p>阅读器完成重构，图像加载改为渐进渲染，夜间阅读的投诉率当季下降约六成。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2024-03">2024.03</time>
+          <div>
+            <h3>发起"新声计划"</h3>
+            <p>面向新人作者开放招募，提供全程责编陪跑与保底稿酬，当年共扶持 26 部原创作品上线。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-08">2026.08</time>
+          <div>
+            <h3>月活读者突破 320 万</h3>
+            <p>与此同时，梦漫漫画的稿件审核周期从平均 14 天压缩至 7 天，新人投稿的反馈速度明显加快。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于梦漫漫画的常见问题</h2>
+        <p>点击问题即可展开答案。如果这里没有你要找的内容，可在页面底部通过反馈入口提交，我们会在两个工作日内回复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>在梦漫漫画阅读需要付费吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>绝大多数连载章节完全免费，不需要注册也能阅读。仅部分已完结作品的精华章节提供单章解锁选项，价格在作品详情页明码标注，且不会影响主线剧情的连续性。我们不做强制广告，也不设置观看倒计时。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>作品更新频率是怎么安排的？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>多数作品采用每周两更或三更的节奏，全站统一在每日 10:00 集中发布。若作者因身体或档期原因需要延期，会在作品页置顶说明并给出预计时间。加入书架后开启提醒，开更时会第一时间收到通知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>我该如何向梦漫漫画投稿？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>需要准备三话试读稿以及完整的分集大纲，通过创作者计划入口提交。编辑部会在 7 个工作日内给出书面反馈，无论是否通过都会说明原因。新人作者可以同时参加"新声计划"获得保底稿酬与责编陪跑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>阅读进度在其他设备上能同步吗？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以。登录同一账号后，书架、收藏、点赞记录与阅读进度会自动同步，切换设备时页面会定位到你上次停留的那一格。若未登录，进度仅保存在当前浏览器本地，清除缓存后将无法恢复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>评论区的剧透如何处理？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>书评区支持剧透内容折叠，发布时勾选剧透标签即可自动隐藏正文。读者可以在设置中添加屏蔽关键词。对严重违规内容，我们会依据社区规范进行删除或禁言处理，处理结果会在反馈页面公示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="creator" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把你的故事，交给梦漫漫画</h2>
+          <p>我们相信好故事值得被认真对待。无论你是画了三年条漫的老手，还是第一次拿起数位板的新人，只要稿子有诚意，编辑部都会认真读完并给出逐条反馈。梦漫漫画为签约作者提供稳定稿酬、分成结算与全流程的创作支持。</p>
+          <div class="cta-actions">
+            <a class="btn btn-white" href="#works">了解代表作品</a>
+            <button class="btn btn-line" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <div class="cta-visual">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="梦漫漫画创作者在数位板上绘制条漫分镜的工作场景" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="mark" aria-hidden="true">梦</span>梦漫漫画</div>
+        <p>梦漫漫画是专注原创国漫与条漫阅读的在线平台，覆盖热血、治愈、科幻、古风与都市五大题材。我们坚持高清画质、稳定更新与克制的社区氛围，让好故事被更多人看见。</p>
+        <div class="social" aria-label="社交媒体">
+          <a href="#top" aria-label="关注梦漫漫画官方微博">微</a>
+          <a href="#top" aria-label="关注梦漫漫画官方公众号">公</a>
+          <a href="#top" aria-label="关注梦漫漫画创作者社区">社</a>
+        </div>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">热门作品</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#journal">漫评资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材频道</h3>
+        <ul>
+          <li><a href="#works">热血少年</a></li>
+          <li><a href="#works">治愈日常</a></li>
+          <li><a href="#works">科幻悬疑</a></li>
+          <li><a href="#works">古风幻境</a></li>
+          <li><a href="#works">都市情感</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>创作者服务</h3>
+        <ul>
+          <li><a href="#creator">投稿与签约</a></li>
+          <li><a href="#creator">新声计划</a></li>
+          <li><a href="#faq">结算与稿酬</a></li>
+          <li><a href="#faq">社区规范</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 梦漫漫画 · 原创国漫阅读平台</span>
+      <span>页面更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "梦漫漫画",
+      "url": "https://www.mengmanmanhua.example/",
+      "description": "梦漫漫画是原创国漫在线阅读平台，提供热血、治愈、科幻、古风与都市题材条漫。",
+      "foundingDate": "2021-04"
+    },
+    {
+      "@type": "WebSite",
+      "name": "梦漫漫画",
+      "url": "https://www.mengmanmanhua.example/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.mengmanmanhua.example/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索 + 标签筛选
+  var search = document.getElementById('workSearch');
+  var tagBar = document.getElementById('tagBar');
+  var grid = document.getElementById('worksGrid');
+  var note = document.getElementById('filterNote');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.work'));
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okTag = (currentTag === 'all') || (tag === currentTag);
+      var okKw = !kw || key.indexOf(kw) !== -1;
+      var visible = okTag && okKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var old = grid.querySelector('.empty-state');
+    if(old) old.remove();
+    if(shown === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty-state';
+      empty.textContent = '没有找到匹配的作品，换个关键词试试，或切换到"全部"题材查看。';
+      grid.appendChild(empty);
+    }
+    note.textContent = '当前展示 ' + shown + ' 部作品' + (kw ? '，关键词："' + kw + '"' : '') + '。';
+  }
+
+  search.addEventListener('input', applyFilter);
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag-btn').forEach(function(b){ b.classList.remove('is-active'); });
+    btn.classList.add('is-active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  // 点赞
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var countEl = btn.querySelector('.count');
+    var heart = btn.querySelector('.heart');
+    var n = parseInt(countEl.textContent, 10);
+    var liked = btn.classList.toggle('is-liked');
+    countEl.textContent = liked ? n + 1 : n - 1;
+    heart.textContent = liked ? '♥' : '♡';
+    btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+  });
+
+  // FAQ 折叠
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var answer = item.querySelector('.faq-a');
+    var isOpen = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    answer.style.maxHeight = isOpen ? answer.scrollHeight + 'px' : '0px';
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给同好吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('链接已复制，快去分享给同好吧');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
